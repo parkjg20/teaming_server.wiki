@@ -1,7 +1,6 @@
 ```
 userNo: 유저 고유번호
 teamingId: 티밍 아이디
-password: 티밍 패스워드
 summonerName: 롤 닉네임
 introduct: 한 줄 소개
 majorPosition: 주 라인
