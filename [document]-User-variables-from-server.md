@@ -1,10 +1,10 @@
 ```
-userNo: 유저 고유번호\n
-teamingId: 티밍 아이디\n
-password: 티밍 패스워드\n
-summonerName: 롤 닉네임\n
-introduct: 한 줄 소개\n
-majorPosition: 주 라인\n
+userNo: 유저 고유번호
+teamingId: 티밍 아이디
+password: 티밍 패스워드
+summonerName: 롤 닉네임
+introduct: 한 줄 소개
+majorPosition: 주 라인
 minorPosition: 서브 라인
 most1: 모스트1
 most2: 모스트2
